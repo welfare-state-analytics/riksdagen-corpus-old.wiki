@@ -1,0 +1,5 @@
+# Curation
+
+For individual 
+
+# Segmentation
