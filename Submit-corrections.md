@@ -22,6 +22,11 @@ If some error occurs multiple times in several protocols, file an issue in this 
 
 Individual segmentation corrections are appended to [its dedicated manual correction file](https://github.com/welfare-state-analytics/riksdagen-corpus/blob/manual-curation/db/segmentation/manual.csv). You add the pattern to be matched _verbatim_ in the _pattern_ column, the type of the segment in the _type_ column. Add the id of the protocol as well.
 
+Available **types** are:
+- speech: transcription of somebody speaking
+- note: description of events in contrast with transcribed. These are part of the text body.
+- metadata: Mainly dates, protocol names etc. that appear in the margins.
+
 For instance, if you wanted to segment **Herr Svensson i Umeå (parti okänt) yttrade:** as a **note** in protocol **prot-1921--ak--47**, add the following line to the manual correction file
 
 ```
