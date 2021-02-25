@@ -1,6 +1,6 @@
 # Swedish parliamentary proceedings - Riksdagens protokoll 1921-2020
 
-_Westac Project, 2020_
+_Westac Project, 2020-21_
 
 TODO: Update to match current pipeline
 
@@ -61,7 +61,7 @@ In addition to the OCR errors, the proceedings contain some metadata that might 
 
 ## 3. Create a metadata catalog
 
-[Wikipedia](https://sv.wikipedia.org/wiki/Listor_%C3%B6ver_ledam%C3%B6ter_av_Sveriges_riksdag) is currently the most extensive digital collection of data on historical Swedish MPs. While there are gaps, its current scope is a good starting point and useful in many applications. Additionally, a (presumably comprehensive) list of the MPs can be found at https://data.riksdagen.se/data/ledamoter/ from 1990 onwards.
+[Wikipedia](https://sv.wikipedia.org/wiki/Listor_%C3%B6ver_ledam%C3%B6ter_av_Sveriges_riksdag) is currently the most extensive digital data collection of historical Swedish MPs. While there are gaps, its current scope is a good starting point and useful in many applications. Additionally, a (presumably comprehensive) list of the MPs can be found at https://data.riksdagen.se/data/ledamoter/ from 1990 onwards.
 
 In the data, speeches are associated with an ID that points to a specific MP in the MP metadata database. Different subsets in the MP database can then be selected, and a subset of the data where these MPs are present can be selected.  
 
