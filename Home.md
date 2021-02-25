@@ -10,7 +10,7 @@ The primary objective of the project is to process both digital speech records a
 
 The general flow of the process is the following:
 
-[[https://github.com/welfare-state-analytics/riksdagen-corpus/blob/dev/img/resegment.png|alt=Data process image]]
+[[https://github.com/welfare-state-analytics/riksdagen-corpus/blob/main/img/resegment.png|alt=Data process image]]
 
 *Input data in yellow, scripts in white, processing databases in blue, intermediary formats in gray, end products in green.*
 
