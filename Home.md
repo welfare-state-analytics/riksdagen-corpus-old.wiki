@@ -2,8 +2,6 @@
 
 _Westac Project, 2020-21_
 
-TODO: Update to match current pipeline
-
 ## Overview
 
 The primary objective of the project is to process both digital speech records and scanned images of parliamentary proceedings, curate the data and segment it into speeches. Additionally, a catalog of the MPs will be created and linked to the speeches.
