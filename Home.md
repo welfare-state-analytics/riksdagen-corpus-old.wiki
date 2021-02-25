@@ -84,9 +84,6 @@ For quality assurance, we have manually curated and segmented 2+2 randomly selec
 ## End product
 
 - Speeches in Parla-Clarin format
-- Structured catalog of MPs and their information
-- List of curation instances of the data, by type *and* by instance. These could be stored and "version controlled" using git LFS.
-- List of speech beginning and ending matches, by type *and* by instance. Git LTS applicable here as well.
+- Structured catalog of MPs and associated metadata
 - Test set consisting of images of text and with corresponding correct  transcriptions
-
-
+- Interface to edit the files both manually and programmatically, with tests / continuous integration 
