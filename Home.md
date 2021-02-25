@@ -6,12 +6,6 @@ _Westac Project, 2020-21_
 
 The primary objective of the project is to process both digital speech records and scanned images of parliamentary proceedings, curate the data and segment it into speeches. Additionally, a catalog of the MPs will be created and linked to the speeches.
 
-The general flow of the process is the following:
-
-[[https://github.com/welfare-state-analytics/riksdagen-corpus/blob/main/img/resegment.png|alt=Data process image]]
-
-*Input data in yellow, scripts in white, processing databases in blue, intermediary formats in gray, end products in green.*
-
 Programmatic part of the project is implemented as a Python package. The documentation of the package can be found under [this link](https://welfare-state-analytics.github.io/parliament_data/parliament_data/).
 
 ## 1. Gathering the data
@@ -46,9 +40,11 @@ The following design choices were made based on the assumptions:
     - The orthogonality constraint in automatic curation is delegated to the author of the changes
 3. In cases of conflict, manual curation takes precedent.
 
-The repository provides a regexp-based approach to automatic curation. The database of the expressions would look something like this
+The repository provides a regexp-based approach to automatic curation. The general flow of the process is the following:
 
-[[https://github.com/welfare-state-analytics/riksdagen-corpus/blob/main/regex.png|alt=octocat]]
+[[https://github.com/welfare-state-analytics/riksdagen-corpus/blob/main/img/resegment.png|alt=Data process image]]
+
+*Input data in yellow, scripts in white, processing databases in blue, intermediary formats in gray, end products in green.*
 
 ## 3. Metadata catalog
 
