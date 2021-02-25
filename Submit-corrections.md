@@ -6,9 +6,13 @@ All curation and edits to segmentation are done directly in the parla-clarin fil
 
 It is possible to make manual corrections directly on the project's github page.
 
-GIF 1: Select a file and start editing
+First, find the protocol file and click on edit:
 
-GIF 2: Commit the edits to a new branch and create a pull request
+[[https://github.com/welfare-state-analytics/riksdagen-corpus/blob/main/img/first.gif|alt=Open protocol file for editing GIF]]
+
+When you are done with the editing, create a pull request:
+
+[[https://github.com/welfare-state-analytics/riksdagen-corpus/blob/main/img/second.gif|alt=Create pull request GIF]]
 
 In addition to that, it is possible to clone the repository, make and commit the changes and pust & create a pull request.
 
