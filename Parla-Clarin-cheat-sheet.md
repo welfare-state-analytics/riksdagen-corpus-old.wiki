@@ -46,12 +46,14 @@ Speeches are contained in a ```<u>``` tag.
 ## Notes
 
 ```xml
-<note type="date" when="2020-02-05">Onsdagen den 5. februari 2020</note>```
+<note type="date" when="2020-02-05">Onsdagen den 5. februari 2020</note>
+```
 
 Date in the YYYY-MM-DD format. Text content includes the original text.
 
 ```xml
-<note type="speaker">Herr talmannen anförde:</note>```
+<note type="speaker">Herr talmannen anförde:</note>
+```
 
 ## Page beginnings
 
