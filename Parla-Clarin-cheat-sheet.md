@@ -43,7 +43,30 @@ Here's a snippet of the content of a parla clarin protocol file
 
 ## Speeches
 
-Speeches are contained in a ```<u>``` tag. 
+Speeches are contained in a ```<u>``` tag. Inside the ```<u>``` tag, there is one or more ```<seg>``` tags that contain the paragraphs of the speech
+
+```xml
+<u who="talmannen_u42fd2">
+  <seg>Hej allihopa!</seg>
+  <seg>Trevligt att träffas.</seg>
+</u>
+```
+
+in addition to , ```<u>``` tags have attributes
+
+```xml
+<u who="talmannen_u42fd2">
+```
+
+who attribute drenotes the speaker.
+
+```xml
+<u xml:id="speech1" cont="speech2">
+<note>15 min paus</note>
+<u xml:id="speech2" prev="speech1">
+```
+
+With the cont and prev tags and IDs, one speech can be connected even with a note in between.
 
 ## Notes
 
