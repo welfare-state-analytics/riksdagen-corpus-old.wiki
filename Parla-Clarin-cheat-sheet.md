@@ -24,9 +24,11 @@ Parla-Clarin is a flexible and complex format. In this project, we use a subset 
 
 # Metadata
 
+TODO: write summary
 
 # Content
 
+Here's a snippet of the content of a parla clarin protocol file
 
 ```xml
 <pb xml:n="1" facs="https://website.com/protokoll-page-1.jpg"/>
