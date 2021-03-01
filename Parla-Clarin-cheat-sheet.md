@@ -52,7 +52,7 @@ Speeches are contained in a ```<u>``` tag. Inside the ```<u>``` tag, there is on
 </u>
 ```
 
-in addition to , ```<u>``` tags have attributes
+in addition to ```<seg>``` tags, ```<u>``` tags have attributes
 
 ```xml
 <u who="talmannen_u42fd2">
