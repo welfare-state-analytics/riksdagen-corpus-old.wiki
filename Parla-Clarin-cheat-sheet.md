@@ -66,7 +66,7 @@ who attribute drenotes the speaker.
 <u xml:id="speech2" prev="speech1">
 ```
 
-With the cont and prev tags and IDs, one speech can be connected even with a note in between.
+With the cont and prev tags and IDs, a speech can be connected even with a note in between.
 
 ## Notes
 
