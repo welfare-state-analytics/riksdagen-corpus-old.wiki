@@ -71,9 +71,9 @@ in addition to ```<seg>``` tags, ```<u>``` tags have attributes
 who attribute drenotes the speaker.
 
 ```xml
-<u xml:id="speech1" cont="speech2">Hej!</u>
+<u xml:id="speech1" cont="speech2" who="talmannen_u42fd2">Hej!</u>
 <note>15 min paus</note>
-<u xml:id="speech2" prev="speech1">Hejdå1</u>
+<u xml:id="speech2" prev="speech1" who="talmannen_u42fd2">Hejdå!</u>
 ```
 
 With the cont and prev tags and IDs, a speech can be connected even with a note in between.
