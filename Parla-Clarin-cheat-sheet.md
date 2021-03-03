@@ -72,7 +72,7 @@ who attribute drenotes the speaker.
 
 ```xml
 <u xml:id="speech1" cont="speech2" who="talmannen_u42fd2">Hej!</u>
-<note>15 min paus</note>
+<note>30 sec paus</note>
 <u xml:id="speech2" prev="speech1" who="talmannen_u42fd2">Hejdå!</u>
 ```
 
