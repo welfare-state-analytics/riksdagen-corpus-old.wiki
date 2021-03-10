@@ -47,3 +47,70 @@ Herr ANDERSSON i Dunker (bf):
 (cp) = centerpartiet
 
 (m) = moderaterna
+
+**For the first chamber:**
+
+**From 1920 to 1947: Herr (or Fru, but include Fröken as well) Lastname:**
+
+or Herr, Lastname, Firstname:
+
+or Herr, Lastname, Firstname, town:
+
+
+But: Herr is a titel used by those with no other title. We also se "Greve Lagerbjelke:", "Herr statsrådet Ekeberg:"
+
+
+Examples:
+
+Herr Ericsson, Aaby:
+
+Herr Strömberg:
+
+Herr Johansson. Johan, i Friggeråker: (this must be an ocr-error: . should be ,)
+
+Herr Larsson, Jacob:
+
+Herr Ekman, Carl Gustaf:
+
+Herr Björkman, Gustaf Adolf:
+
+Herr von Heland:
+
+Herr Nilsson, Johan, i Malmö:
+
+
+**From 1948 to 1952: the same basic pattern, but names are capitalized:**
+
+Examples:
+
+
+Herr ANDERSSON, JONES ERIK:
+
+Herr statsrådet LANGE:
+
+Herr NÄSLUND (kort genmäle):
+
+
+**From 1953 to 1970: Herr or Fru or Fröken LASTNAME (party signature):**
+
+or Herr or Fru or Fröken LASTNAME, FIRSTNAME [or other title, like talman] (party signature, the same as in the second chamber):
+
+or, in an ongoing debate, we also see Herr or Fru or Fröken LASTNAME genmälde: (or similar constructs)
+
+somtimes a , is added after the name
+
+
+
+Herr OHLON (fp):
+
+Herr LUNDSTRÖM (fp):
+
+Herr KARLSSON, GUSTAF (s):
+
+Herr förste vice talmannen STRAND (s):
+
+Fru HAMRIN-THORELL genmäle:
+
+Herr PERSSON, HELMER, genmäle:
+
+Herr HANSSON, NILS, (fp):
