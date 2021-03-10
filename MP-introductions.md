@@ -52,9 +52,9 @@ Herr ANDERSSON i Dunker (bf):
 
 **From 1920 to 1947: Herr (or Fru, but include Fröken as well) Lastname:**
 
-or Herr, Lastname, Firstname:
+or Herr Lastname, Firstname:
 
-or Herr, Lastname, Firstname, town:
+or Herr Lastname, Firstname, town:
 
 
 But: Herr is a titel used by those with no other title. We also se "Greve Lagerbjelke:", "Herr statsrådet Ekeberg:"
