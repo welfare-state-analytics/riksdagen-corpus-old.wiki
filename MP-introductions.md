@@ -7,9 +7,13 @@ In the second chamber, from 1920 to 1947: Always with "Herr" (or "Fru Nordgren")
 
 Examples:
 Herr Moberger:
+
 Herr Lövgren i Nyborg, som yttrade:
+
 Herr Norman, vilken anförde:
+
 Herr Magnusson i Skövde:
+
 Herr Johnsson i Stockholm, som anförde:
 
 
