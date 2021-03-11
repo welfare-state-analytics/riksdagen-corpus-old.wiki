@@ -115,6 +115,11 @@ Herr PERSSON, HELMER, genmäle:
 
 Herr HANSSON, NILS, (fp):
 
+Herr statsrådet och chefen för justitiedepartementet GEIJER erhöll ordet för att besvara herr Richardsons (fp) fråga angående skyddet för privatperson mot avlyssning, vilken fråga intagits i kammarens protokoll för den 18 februari, och anförde:
+
+Ordet lämnades därefter till herr statsrådet och chefen för jordbruksdepartementet BENGTSSON, som tillkännagivit, att han hade för avsikt att vid detta sammanträde besvara herr Nils Nilssons (ep) interpellation om försök med nya driftsformer m. m. för jordbruket i skogslänen, och nu yttrade:
+
+
 
 **Examples from 1975 to 1985:**
 
