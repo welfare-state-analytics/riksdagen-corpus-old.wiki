@@ -114,3 +114,28 @@ Fru HAMRIN-THORELL genmäle:
 Herr PERSSON, HELMER, genmäle:
 
 Herr HANSSON, NILS, (fp):
+
+
+**Examples from 1975 to 1985:**
+
+Herr TALMANNEN: 
+
+Herr TALMANNEN yttrade: 
+
+Herr statsministern Palme angav härefter följande regeringsförklaring:
+
+Herr LARSSON i Borrby (c):
+
+Fru KRISTERSSON (m):
+
+Fröken MATTSON (s):
+
+Fru THORSSON (s) kort genmäle: 
+
+Fru statsrådet SIGURDSEN:
+
+Anf. 54 STEN AVENSSON (m) replik:
+
+Anf. Socialminister KARIN SÖDER:
+
+Anf. 63 Statsrådet ELISABET HOLM :
