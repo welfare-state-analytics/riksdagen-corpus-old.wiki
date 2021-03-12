@@ -1,12 +1,13 @@
 **First - there is a difference between the chambers.** I have started with the second chamber. Note that we might want to use chamber to identify speakers. Example: They use "Herr Öhman" för Oscar Öhman in the second chamber. There was another Öhman (Ivar), but he was in the first chamber. They add town or district to distinguish speakers with identical lastnames, but not if the speakers have seats in different chambers.
 
 
+# Andra kammaren
+
 **In the second chamber, from 1920 to 1947:** Always with "Herr" (or "Fru Nordgren"), then the lastname, sometimes with "i" the town/region. This is often followed by ":", but sometimes we se things added, like "som yttrade", "vilken anförde".
-
-
 
 Examples:
 
+```
 Herr Moberger:
 
 Herr Lövgren i Nyborg, som yttrade:
@@ -16,7 +17,7 @@ Herr Norman, vilken anförde:
 Herr Magnusson i Skövde:
 
 Herr Johnsson i Stockholm, som anförde:
-
+```
 
 **In the second chamber from 1948 to 1952:** as before, but LASTNAME is capitalized, Herr SVENSSON i Ljungskile:
 
@@ -24,12 +25,13 @@ Herr Johnsson i Stockholm, som anförde:
 
 Examples
 
+```
 Fröken KARLSSON (h):
 
 Herr ERIKSSON i Sandby (s):
 
 Herr ANDERSSON i Dunker (bf):
-
+```
 
 
 (s) = socialdemokraterna
@@ -48,7 +50,8 @@ Herr ANDERSSON i Dunker (bf):
 
 (m) = moderaterna
 
-**For the first chamber:**
+
+# Första kammaren
 
 **From 1920 to 1947: Herr (or Fru, but include Fröken as well) Lastname:**
 
@@ -62,6 +65,7 @@ But: Herr is a titel used by those with no other title. We also se "Greve Lagerb
 
 Examples:
 
+```
 Herr Ericsson, Aaby:
 
 Herr Strömberg:
@@ -77,19 +81,19 @@ Herr Björkman, Gustaf Adolf:
 Herr von Heland:
 
 Herr Nilsson, Johan, i Malmö:
-
+```
 
 **From 1948 to 1952: the same basic pattern, but names are capitalized:**
 
 Examples:
 
-
+```
 Herr ANDERSSON, JONES ERIK:
 
 Herr statsrådet LANGE:
 
 Herr NÄSLUND (kort genmäle):
-
+```
 
 **From 1953 to 1970: Herr or Fru or Fröken LASTNAME (party signature):**
 
@@ -100,7 +104,7 @@ or, in an ongoing debate, we also see Herr or Fru or Fröken LASTNAME genmälde:
 somtimes a , is added after the name
 
 
-
+```
 Herr OHLON (fp):
 
 Herr LUNDSTRÖM (fp):
@@ -118,11 +122,13 @@ Herr HANSSON, NILS, (fp):
 Herr statsrådet och chefen för justitiedepartementet GEIJER erhöll ordet för att besvara herr Richardsons (fp) fråga angående skyddet för privatperson mot avlyssning, vilken fråga intagits i kammarens protokoll för den 18 februari, och anförde:
 
 Ordet lämnades därefter till herr statsrådet och chefen för jordbruksdepartementet BENGTSSON, som tillkännagivit, att han hade för avsikt att vid detta sammanträde besvara herr Nils Nilssons (ep) interpellation om försök med nya driftsformer m. m. för jordbruket i skogslänen, och nu yttrade:
+```
 
-
+# Unicameral era
 
 **Examples from 1975 to 1985:**
 
+```
 Herr TALMANNEN: 
 
 Herr TALMANNEN yttrade: 
@@ -144,3 +150,4 @@ Anf. 54 STEN AVENSSON (m) replik:
 Anf. Socialminister KARIN SÖDER:
 
 Anf. 63 Statsrådet ELISABET HOLM :
+```
